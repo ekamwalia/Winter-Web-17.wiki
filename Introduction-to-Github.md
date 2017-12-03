@@ -56,7 +56,7 @@ git checkout -b <yourname>
 
 ## Step 6: Add and Commit 
 
-Create a new folder with your name, and inside this folder, create any empty .txt file and save it with <yourname>.txt. Since this is done locally, the changes won't show up on the repo. 
+Create a new folder with your name, and inside this folder, create any empty .txt file and save it with yourname.txt. Since this is done locally, the changes won't show up on the repo. 
 However, if you go to the project directory through terminal/git bash and execute the command 
 git status, you’ll see there are changes.
 Here we have two commands, add and commit. Add adds the new changes made to a staging area, where it prepares to be committed. After that when you use the git commit command, it commits these changes. The syntax for these commands is :
