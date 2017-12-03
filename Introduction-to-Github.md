@@ -7,7 +7,7 @@ Git is a free and open source distributed version control system designed to han
 A Version Control System (VCS) is a used to keep every version of an image or layout(which you would most certainly want to) if you are or want to be a graphic or web designer. It allows you to revert selected files back to a previous state, revert the entire project back to a previous state, compare changes over time, see who last modified something that might be causing a problem, who introduced an issue and when, and more. Using a VCS also generally means that if you screw things up or lose files, you can easily recover. In addition, you get all this for very little overhead.
 I'm going to go through the steps needed to submit your code in this post.
 
-## Step 1: Signing up for Git.
+## Step 1: Signing up for Git
  
 Go to https://github.com/ and sign up. If you're already signed up,
 directly login.
