@@ -65,7 +65,12 @@ git add .
 git commit -m"My first commit"
 ```
 
-. specifies to add all changes.
+```.``` specifies to add all changes.
+Specifying a particular set of files will add only those files to commit. For example,
+
+```git add index.js ```
+
+This command will add only the index.js file to the commit.
 
 ## Step 7: Push
 
