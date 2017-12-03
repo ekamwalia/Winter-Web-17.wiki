@@ -7,25 +7,30 @@ Git is a free and open source distributed version control system designed to han
 A Version Control System (VCS) is a used to keep every version of an image or layout(which you would most certainly want to) if you are or want to be a graphic or web designer. It allows you to revert selected files back to a previous state, revert the entire project back to a previous state, compare changes over time, see who last modified something that might be causing a problem, who introduced an issue and when, and more. Using a VCS also generally means that if you screw things up or lose files, you can easily recover. In addition, you get all this for very little overhead.
 I'm going to go through the steps needed to submit your code in this post.
 
-## Step 1: Signing up for Git. 
+## Step 1: Signing up for Git.
+ 
 Go to https://github.com/ and sign up. If you're already signed up,
 directly login.
 
 ## Step 2: Repositories
+
 Github stores code in repositories, which you can basically think of as folders for your code. Multiple people can collaborate on one repo and work together. Once you login, go to the repo that has been created for the winter project.
 
-## Step 3: Installing cli or Git Bash
+## Step 3: Installing Command Line Interface or Git Bash
+
 You can work via the Github desktop app, but learning how to navigate your way around the command line is essential, so we suggest using the command line. Linux/Mac users can directly access git via the terminal, but windows users cannot. So all those who use Windows, download and
 install a software called Git Bash.
 
 https://git-scm.com/downloads
 
 ## Step 4: Cloning a Repo
+
 In this step we clone the existing repo. Cloning essentially means creating a copy of the repository on your local computer. This is done by the command git clone. When you click the green button on the repo page which says clone/download, you'll see a link. Navigate to the desired directory through git bash, and then type
 
  git clone <link>
 
 ## Step 5: Creating a Branch
+
 Once you have cloned the repo, navigate into it using the change directory command in your terminal or git bash
  
 cd <reponame>
@@ -38,7 +43,8 @@ git checkout <yourname>
 You guys can do both together also using the following command
 git checkout -b <yourname>
 
-## Step 6: Commiting to a repo
+## Step 6: Add and Commit 
+
 Create a new folder with your name, and inside this folder, create any empty .txt file and save it with <yourname>.txt. Since this is done locally, the changes won't show up on the repo. 
 However, if you go to the project directory through terminal/git bash and execute the command 
 git status, you’ll see there are changes.
@@ -49,6 +55,7 @@ git commit -m"My first commit"
 . specifies to add all changes.
 
 ## Step 7: Push
+
 Once the changes have been committed, you need to push these changes to your branch 
 online. The command for this is
 
@@ -68,6 +75,9 @@ https://try.github.io/
 https://www.sitepoint.com/git-for-beginners/
 
 https://git-scm.com/book/en/v1/Git-Branching-What-a-Branch-Is
+
+## Link to the documenetation
+https://git-scm.com/book/en/v2
 
 Try getting started with git in a day or two, so that we can move forward with the actual Web Dev
 tasks :)
