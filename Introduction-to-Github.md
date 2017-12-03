@@ -27,21 +27,32 @@ https://git-scm.com/downloads
 
 In this step we clone the existing repo. Cloning essentially means creating a copy of the repository on your local computer. This is done by the command git clone. When you click the green button on the repo page which says clone/download, you'll see a link. Navigate to the desired directory through git bash, and then type
 
+```
  git clone <link>
+```
 
 ## Step 5: Creating a Branch
 
 Once you have cloned the repo, navigate into it using the change directory command in your terminal or git bash
- 
+
+``` 
 cd <reponame>
+```
 
 In this Winter Project, all you guys will be creating your respective branches and be working on them. The default branch name in Git is master. To create a new branch with your name, we use the command 
+```
 git branch <yourname>
+```
 
 Now, to switch from the master to your branch, we run the git checkout command
+```
 git checkout <yourname>
+```
 You guys can do both together also using the following command
+
+```
 git checkout -b <yourname>
+```
 
 ## Step 6: Add and Commit 
 
@@ -49,8 +60,10 @@ Create a new folder with your name, and inside this folder, create any empty .tx
 However, if you go to the project directory through terminal/git bash and execute the command 
 git status, you’ll see there are changes.
 Here we have two commands, add and commit. Add adds the new changes made to a staging area, where it prepares to be committed. After that when you use the git commit command, it commits these changes. The syntax for these commands is :
+```
 git add .
 git commit -m"My first commit"
+```
 
 . specifies to add all changes.
 
@@ -59,7 +72,9 @@ git commit -m"My first commit"
 Once the changes have been committed, you need to push these changes to your branch 
 online. The command for this is
 
+```
 git push origin <yourname>
+```
 
 Following which you will be asked for your username and password. If everything goes correctly, the changes will be pushed. Now when you navigate to the repo on github, you should see a folder with your name having a .txt file in it.
 
