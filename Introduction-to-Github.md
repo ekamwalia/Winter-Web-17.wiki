@@ -26,7 +26,7 @@ https://git-scm.com/downloads
 ## Step 4: Cloning a Repo
 
 In this step we clone the existing repo. Cloning essentially means creating a copy of the repository on your local computer. This is done by the command git clone. When you click the green button on the repo page which says clone/download, you'll see a link. Navigate to the desired directory through git bash, and then type
-
+the command below where the link is to be replaced by https://github.com/EkamWalia/Winter-Web-17.git
 ```
  git clone <link>
 ```
